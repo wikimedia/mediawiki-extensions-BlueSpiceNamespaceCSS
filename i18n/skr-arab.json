@@ -1,8 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"bs-namespacecss-specialmanager-label-namespacename": "ناں جاہ"
+	"bs-namespacecss-desc": "ناں تھاں خاص سٹائل",
+	"bluespicenamespacecssmanager": "ناں تھاں-CSS مینیجر",
+	"bs-namespacecss-text": "ناں تھاں CSS",
+	"bs-namespacecss-specialmanager-label-namespacename": "ناں جاہ",
+	"bs-namespacecss-specialmanager-label-sourcepage": "ذریعہ صفحہ",
+	"apihelp-bs-namespacecss-store-summary": "ناں تھاں تے انہاں دے ممکنہ CSS ذریعہ صفحے درج کریندی ہے۔ ExtJS Store پیرامیٹر لاڳو کریندی ہے۔"
 }
